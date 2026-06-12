@@ -1,0 +1,9 @@
+services:
+  portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: my-management-apps
+    ports:
+      - "8080:80"
+    restart: unless-stopped
